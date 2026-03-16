@@ -1,0 +1,15 @@
+{
+  "scripts": {
+    "test:e2e:open": "cypress open"
+  },
+  "devDependencies": {
+    "@types/cypress": "^0.1.6",
+    "cypress": "^15.11.0"
+  },
+  "dependencies": {
+    "react-router-dom": "^7.13.1"
+  },
+  "compilerOptions": {
+    "types": ["cypress"]
+  }
+}
